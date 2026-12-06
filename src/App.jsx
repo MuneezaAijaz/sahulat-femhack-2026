@@ -37,7 +37,7 @@ function DashboardRedirect() {
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/sahulat-femhack-2026">
       <AuthProvider>
         <Routes>
           <Route path="/" element={<DashboardRedirect />} />
